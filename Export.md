@@ -1,1 +1,1 @@
-git archive --format=tar --prefix=PBPrivate/ HEAD | gzip >../pbprivate-1.0.0.tar.gz
+`git archive --format=tar --prefix=PBPrivate/ HEAD | gzip >../pbprivate-1.0.0.tar.gz`
